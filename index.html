@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | E-commerce product page</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="main-header">
+      <div class="logo-container">
+        <h1 class="logo">sneakers</h1>
+      </div>
+      <nav class="nav-capsule">
+        <ul class="nav-links">
+          <li><a href="#">Collections</a></li>
+          <li><a href="#">Men</a></li>
+          <li><a href="#">Women</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="cart-btn">
+        <img src="./images/icon-cart.svg" alt="cart icon" class="cart-icon"/>
+        <span class="cart-count">0</span>
+      </div>
+      <div class="cart-modal" id="cart-modal">
+    <div class="cart-header">
+        <h4>Cart</h4>
+    </div>
+    <hr>
+    <div class="cart-content" id="cart-content">
+        <p class="empty-msg">Your cart is empty.</p>
+    </div>
+</div>
+      <div class="avatar-btn">
+        <img src="./images/image-avatar.png" alt="avatar icon" />
+      </div>
+    </header>
+
+    <main class="main-content">
+      <section class="product-image-container">
+        <img
+          src="./images/image-product-1.jpg"
+          alt="product image"
+          class="product-image"
+        />
+        <div class="thumbnail-container">
+          <img
+            src="./images/image-product-1-thumbnail.jpg"
+            alt="product thumbnail 1"
+            class="thumbnail active"
+          />
+          <img
+            src="./images/image-product-2-thumbnail.jpg"
+            alt="product thumbnail 2"
+            class="thumbnail"
+          />
+          <img
+            src="./images/image-product-3-thumbnail.jpg"
+            alt="product thumbnail 3"
+            class="thumbnail"
+          />
+          <img
+            src="./images/image-product-4-thumbnail.jpg"
+            alt="product thumbnail 4"
+            class="thumbnail"
+          />
+        </div>
+      </section>
+      <section class="product-info">
+        <h2 class="product-brand">Sneaker Company</h2>
+        <h1 class="product-title">Fall Limited Edition Sneakers</h1>
+        <p class="product-description">
+          These low-profile sneakers are your perfect casual wear companion.
+          Featuring a durable rubber outer sole, they’ll withstand everything
+          the weather can offer.
+        </p>
+        <div class="product-pricing">
+          <span class="product-price">$125.00</span>
+          <span class="product-discount">50%</span>
+          <span class="product-original-price">$250.00</span>
+        </div>
+        <div class="product-quantity">
+          <button class="minus">-</button>
+          <span class="quantity">0</span>
+          <button class="plus">+</button>
+        </div>
+        <button class="add-to-cart-btn">Add to cart</button>
+      </section>
+    </main>
+    <script src="index.js"></script>
+  </body>
+</html>
